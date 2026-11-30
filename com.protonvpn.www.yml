@@ -619,8 +619,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ProtonVPN/python-proton-vpn-api-core
-        tag: v6.1.2
-        commit: c7d95887379b5704303ebcb7989545a94d71406d
+        tag: v6.2.0
+        commit: b8550de39ffb75cc403b625365972912440f5657
         disable-submodules: true
         x-checker-data:
           type: anitya
@@ -646,8 +646,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ProtonVPN/proton-vpn-cli.git
-        tag: v1.1.1
-        commit: 11554a30f392bafa01614ec384bdc04024c5ee83
+        tag: v1.1.2
+        commit: 89351403e86e5fc6a3944c996d5b177e041ffe52
         disable-submodules: true
         x-checker-data:
           type: anitya
@@ -685,8 +685,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ProtonVPN/proton-vpn-gtk-app
-        tag: v4.19.1
-        commit: ce85431c82a4bed821a3297cca5055e5633a356f
+        tag: v4.20.0
+        commit: afbe35e74a14cf974d1b864eb2971abb0ac17758
         disable-submodules: true
         x-checker-data:
           type: anitya
