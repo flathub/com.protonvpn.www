@@ -653,8 +653,6 @@ modules:
           type: anitya
           project-id: 387797
           tag-template: v$version
-      - type: patch
-        path: patches/proton-vpn-cli/remove-local-agent-dep.patch
 
   - name: proton-vpn-gtk-app
     buildsystem: simple
