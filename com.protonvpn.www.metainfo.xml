@@ -4,10 +4,13 @@
     <metadata_license>CC0-1.0</metadata_license>
     <project_license>GPL-3.0</project_license>
     <name>Proton VPN</name>
+    <name xml:lang="fa">وی‌پی‌ان پروتون</name>
     <developer id="com.protonvpn">
         <name>Proton AG</name>
+        <name xml:lang="fa">پروتون</name>
     </developer>
     <summary>Secures your internet and protects your online privacy</summary>
+    <summary xml:lang="fa">اینترنتتان را ایمن و از محرمانگی برخطتان محافظت می‌کند</summary>
     <launchable type="desktop-id">com.protonvpn.www.desktop</launchable>
     <description>
         <p>
@@ -96,6 +99,7 @@
     <screenshots>
         <screenshot type="default">
             <caption>Proton VPN application window open on an Ubuntu desktop, showing a list of countries to connect to.</caption>
+            <caption xml:lang="fa">پنجرهٔ برنامهٔ وی‌پی‌ان پروتون روی میزکار اوبونتو در حال نمایش سیاهه‌ای کشور‌ها برای وصل شدن.</caption>
             <image>
                 https://res.cloudinary.com/dbulfrlrz/images/f_auto,q_auto/v1721663577/wp-vpn/ubuntu-desktop/ubuntu-desktop.png</image>
         </screenshot>
@@ -211,5 +215,9 @@
         <keyword>linux vpn</keyword>
         <keyword>secure internet</keyword>
         <keyword>online privacy</keyword>
+        <keyword xml:lang="fa">وی‌پی‌ان</keyword>
+        <keyword xml:lang="fa">وی‌پی‌ان گنو/لینوکس</keyword>
+        <keyword xml:lang="fa">اینترنت امن</keyword>
+        <keyword xml:lang="fa">محرمانگی برخط</keyword>
     </keywords>
 </component>
